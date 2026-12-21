@@ -144,7 +144,6 @@ select.invalid {
   margin-bottom: 8px;
 }
 
-/* Botões */
 .actions {
   display: flex;
   justify-content: flex-end;
@@ -227,7 +226,6 @@ select.invalid {
   display: block;
 }
 
-
 @media (max-width: 900px) {
   .page {
     grid-template-columns: 1fr;
@@ -279,7 +277,6 @@ select.invalid {
   margin-top: 25px;
 }
 
-
 @media (max-width: 760px) {
   .illustration-img {
     max-width: 260px;
@@ -323,7 +320,6 @@ select.invalid {
   display: block;
 }
 
-/* Celular */
 @media (max-width: 900px) {
   .layout {
     grid-template-columns: 1fr !important;
